@@ -22,3 +22,121 @@ h1,h2,h3,h4 {
     font-family: 'Poppins', sans-serif;
 }
 
+/* Botões de acessibilidade */
+.acessibilidade {
+    display: flex;
+    justify-content: flex-start;
+    gap: 10px;
+    padding: 15px;
+}
+
+.acessibilidade button {
+    background-color: #17391F;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 15px;
+    cursor: pointer;
+}
+
+/* Acessibilidade -contraste */
+
+body.contraste {
+    background-color: #101B16 !important;
+    color: #F8F6EF !important;
+}
+
+/* Links */
+body.contraste a {
+    color: #FFD166 !important;
+}
+
+/* Botões: altera somente as cores */
+body.contraste button,
+body.contraste .btn,
+body.contraste .btn-produtos {
+    background-color: #F4B400 !important;
+    color: #101B16 !important;
+    border-color: #F4B400 !important;
+}
+
+/* Botões de acessibilidade */
+body.contraste .acessibilidade button {
+    background-color: transparent !important;
+    color: #F8F6EF !important;
+    border: 1px solid #F8F6EF !important;
+}
+/* Correção dos textos no modo escuro */
+body.contraste .logo,
+body.contraste .secao-titulo,
+body.contraste .secao-descricao,
+body.contraste .lema {
+    color: #F8F6EF !important;
+}
+body.contraste .aviso {
+    background-color: #243D30 !important;
+}
+
+body.contraste .aviso-texto strong,
+body.contraste .aviso-texto span {
+    color: #F8F6EF !important;
+}
+body.contraste .topo {
+    background-color: #172B20 !important;
+}
+/* Modo escuro - Fale Conosco */
+
+body.contraste .banner {
+    background-color: #162A20 !important;
+}
+
+body.contraste .formulario {
+    color: #17391F !important;
+}
+
+body.contraste .formulario h2,
+body.contraste .formulario label,
+body.contraste .formulario small,
+body.contraste .formulario p {
+    color: #17391F !important;
+}
+/* Quem somos - modo escuro */
+body.contraste .informacoes > p {
+    color: #F8F6EF !important;
+}
+
+body.contraste .integrante h4,
+body.contraste .integrante p {
+    color: #17391F !important;
+}
+/* Padronização dos botões de acessibilidade */
+.acessibilidade {
+    display: flex !important;
+    justify-content: flex-start !important;
+    gap: 10px;
+    padding: 15px !important;
+    margin: 0 !important;
+}
+
+.acessibilidade button {
+    width: auto !important;
+    flex: none !important;
+    border-radius: 25px !important;
+    padding: 8px 15px !important;
+    margin: 0 !important;
+}
+/* Login - fundo lateral no modo escuro */
+body.contraste .hero {
+    background-color: #162A20 !important;
+}
+/* Login - contas de demonstração */
+body.contraste .demo-title,
+body.contraste .demo-password {
+    color: #17391F !important;
+}
+body.contraste .hero {
+    background-color: #16291F !important;
+}
+body.contraste main.container {
+    background-color: #16291F !important;
+}
