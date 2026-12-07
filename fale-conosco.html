@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Fale Conosco</title>
     <link rel="stylesheet" href="css/faleconosco.css">
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 
 <body>
@@ -23,7 +24,11 @@
             </div>
         </nav>
     </header>
-
+<div class="acessibilidade">
+    <button onclick="diminuirFonte()">A-</button>
+    <button onclick="aumentarFonte()">A+</button>
+    <button onclick="alterarContraste()">Modo escuro</button>
+</div>
     <section class="banner">
         <h1>Fale conosco</h1>
         <p>Produtor, restaurante, mercado ou professor: sua mensagem é bem-vinda.</p>
@@ -127,5 +132,6 @@
     </footer>
 
     <script src="js/fale-conosco.js"></script>
+    <script src="js/acessibilidade.js"></script>
 </body>
 </html>
